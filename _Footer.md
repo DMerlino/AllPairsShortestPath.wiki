@@ -1,2 +1,2 @@
-|[Home](https://github.com/DMerlino/AllPairsShortestPath/wiki/home) | About | Setup/Configuration | Contact |
+|[Home](https://github.com/DMerlino/AllPairsShortestPath/wiki/home) | [About](https://github.com/DMerlino/AllPairsShortestPath/wiki/about)|[Setup](https://github.com/DMerlino/AllPairsShortestPath/wiki/setup) |[Contact](https://github.com/DMerlino/AllPairsShortestPath/wiki/Contact) |
 |------|-------|---------------------|---------|
