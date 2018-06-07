@@ -3,3 +3,6 @@ Welcome to the All Pairs Shortest Path Problem! This wiki is the main source of 
 
 ## Quick Navigation
 
+| About   | Setup  | Contact |
+|---------|--------|---------|
+|Link     | Link   | Link    |
