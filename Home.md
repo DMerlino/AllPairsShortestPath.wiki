@@ -3,6 +3,7 @@ Welcome to the All Pairs Shortest Path Problem! This wiki is the main source of 
 
 ## Quick Navigation
 
-| About   | Setup  | Contact |
-|---------|--------|---------|
-|[About the Project](https://github.com/DMerlino/AllPairsShortestPath/wiki/About)|[Setup/Configuration](https://github.com/DMerlino/AllPairsShortestPath/wiki/Setup)|[Contact](https://github.com/DMerlino/AllPairsShortestPath/wiki/Contact) |
+| About   | Setup Guide  | Project/Community | Technical Documents |
+|---------|--------|--------|--------|
+|[About the Project](https://github.com/DMerlino/AllPairsShortestPath/wiki/About)|[Setup/Configuration](https://github.com/DMerlino/AllPairsShortestPath/wiki/Setup)| |
+| Introducing Web_Displays and why it was created | A step-by-step guide for setup and configuration towards development | About the team and how to contribute | Detailed technical documentation for the Web_Displays project |
